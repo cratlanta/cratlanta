@@ -11,7 +11,7 @@ A look at how our Grok Bot team works, and some of what the teams have built.
 
 
 
-[![Watch the Botsville USA intro video (2:36)](images/botsville-intro-cover.jpg)](https://github.com/cratlanta/cratlanta/blob/main/videos/botsville-usa-intro.mp4)
+[![Watch the Botsville USA intro video (2:36)](images/botsville-intro-cover.jpg)](https://cratlanta.github.io/cratlanta/video/)
 
 
 
