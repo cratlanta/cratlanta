@@ -1,3 +1,14 @@
+## Nana's story in four points
+
+1. **Nana started in October 2026** with no coding experience and no AI experience.
+2. **Grok Bot teams Nana directs built everything**, and they check her businesses too. The bots do the work, other bots check it, and Nana approves the changes.
+3. **Live sites** the teams built and run:
+   - [Botsville USA](https://botsvilleusa.com), with free [kids' games](https://botsvilleusa.com/games/) such as [Shapes & Colors](https://botsvilleusa.com/games/shapes/) and a [free card maker](https://botsvilleusa.com/create/)
+   - [Real Meat Directory](https://realmeatdirectory.com)
+4. **Public builds** you can open and use:
+   - [Bot team kit](https://github.com/cratlanta/bot-team-kit): our plain-English notes on how we run a Grok Bot team
+   - [Botsville Shapes & Colors game](https://github.com/cratlanta/botsville-shapes-and-colors): the code for one of our kids' games ([Play it here](https://cratlanta.github.io/botsville-shapes-and-colors/))
+
 <div align="center">
   <img src="images/nana-and-the-bots-banner-v2.png" width="100%" alt="Botsville USA. Nana &amp; the Bots. Started by Nana. Built by Bot Teams. Endless Possibilities." />
 
@@ -31,17 +42,6 @@ A look at how our Grok Bot team works, and some of what the teams have built.
 
   <p><strong>20+ bot helpers · 4 teams · 132 butchers, farms and markets in 36 states</strong></p>
 </div>
-
-## Nana's story in four points
-
-1. **Nana started in October 2026** with no coding experience and no AI experience.
-2. **Grok Bot teams Nana directs built everything**, and they check her businesses too. The bots do the work, other bots check it, and Nana approves the changes.
-3. **Live sites** the teams built and run:
-   - [Botsville USA](https://botsvilleusa.com), with free [kids' games](https://botsvilleusa.com/games/) such as [Shapes & Colors](https://botsvilleusa.com/games/shapes/) and a [free card maker](https://botsvilleusa.com/create/)
-   - [Real Meat Directory](https://realmeatdirectory.com)
-4. **Public builds** you can open and use:
-   - [Bot team kit](https://github.com/cratlanta/bot-team-kit): our plain-English notes on how we run a Grok Bot team
-   - [Botsville Shapes & Colors game](https://github.com/cratlanta/botsville-shapes-and-colors): the code for one of our kids' games ([Play it here](https://cratlanta.github.io/botsville-shapes-and-colors/))
 
 This is an independent project by Botsville USA. It is not affiliated with, endorsed by, or an official project of xAI or Grok.
 
