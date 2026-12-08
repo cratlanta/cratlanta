@@ -11,7 +11,7 @@ A look at how our Grok Bot team works, and some of what the teams have built.
 
 
 
-https://github.com/user-attachments/assets/d500ed0c-97d6-426a-abb8-76aa8a64ef81
+https://github.com/user-attachments/assets/eb7a4117-b3ae-4d53-8007-4b1d12508ef3
 
 
 
