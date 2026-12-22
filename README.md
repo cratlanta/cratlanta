@@ -19,7 +19,7 @@ This is an independent project by Botsville USA. It is not affiliated with, endo
 
 ## The short version
 
-1. **Nana Carley started in October 2026** with no coding experience and no AI experience.
+1. **Nana started in October 2026** with no coding experience and no AI experience.
 2. **Grok Bot teams she directs built the sites below.** The bots do the work, other bots check it, and Nana approves every change before it goes live.
 3. **We write down how we run the teams**, including the mistakes, in a free kit: **[bot-team-kit](https://github.com/cratlanta/bot-team-kit)**.
 4. **One small game is open source** with tests and a green GitHub check: **[botsville-shapes-and-colors](https://github.com/cratlanta/botsville-shapes-and-colors)** ([play it here](https://cratlanta.github.io/botsville-shapes-and-colors/)).
