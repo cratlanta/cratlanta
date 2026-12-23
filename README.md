@@ -36,7 +36,7 @@ This is an independent project by Botsville USA. It is not affiliated with, endo
 
 **What works (checked December 11, 2026)**
 
-- The sites below were all open and answering when we checked on December 11, 2026 (botsvilleusa.com, its Games, Card Maker, Kabotsville, Builders, Keepsakes, Business Center and Privacy pages, Real Meat Directory and Home Repair Referral).
+- The sites below were all open and answering when we checked on December 11, 2026 (botsvilleusa.com, its Games, Card Maker, Builders, Keepsakes, Business Center and Privacy pages, Real Meat Directory and Home Repair Referral).
 - Botsville Shapes & Colors has 22 automatic tests, a code check and a missing-file check, and its GitHub check was passing on its last run.
 - Nothing goes live, gets spent or is sent to a customer until Nana says yes. Every site change is checked on a phone-size screen first.
 - The bots post finished work with a link, screenshot or file name so a person can open it.
@@ -70,11 +70,6 @@ This is an independent project by Botsville USA. It is not affiliated with, endo
       <a href="https://botsvilleusa.com"><img src="images/botsville-home-dec7-2026.jpg" alt="Botsville USA homepage" width="100%" /></a><br />
       <strong><a href="https://botsvilleusa.com">Botsville USA</a></strong><br />
       Kids' books on Amazon, free read-along books and coloring pages, kids' stories and Lessons, free <a href="https://botsvilleusa.com/games/">kids' games</a>, and Botsville Keepsakes on Etsy.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://botsvilleusa.com/kabotsville/"><img src="images/kabotsville.jpg" alt="Kabotsville homepage" width="100%" /></a><br />
-      <strong><a href="https://botsvilleusa.com/kabotsville/">Kabotsville</a></strong><br />
-      Jewish holidays, books and stories, plus everything from Botsville.
     </td>
   </tr>
   <tr>
@@ -118,7 +113,7 @@ The board is private. The [bot team kit](https://github.com/cratlanta/bot-team-k
 
 ## Books and shop
 
-Books by Botsville USA on [Amazon](https://www.amazon.com/author/botsvilleusa): *Saving Botsville: Book 1: The Playground Rescue*, *My Aleph-Bet Coloring Book*, *My Shabbat Coloring Book*, and *Kabotsville Jewish Holidays*.
+Books by Botsville USA on [Amazon](https://www.amazon.com/author/botsvilleusa): *Saving Botsville: Book 1: The Playground Rescue*, *My Aleph-Bet Coloring Book*, and *My Shabbat Coloring Book*.
 
 Custom family and pet keepsakes in the [BotsvilleKeepsakes shop on Etsy](https://www.etsy.com/shop/BotsvilleKeepsakes). Digital files you print; nothing is mailed.
 
