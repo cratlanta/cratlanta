@@ -46,7 +46,7 @@ This is an independent project by Botsville USA. It is not affiliated with, endo
 - **Bots lose their memory.** In a long job a bot forgets rules, mixes up jobs or redoes finished work. This is the biggest problem we have had since October.
 - **Our own rules piled up.** By December 11 our rulebook had 82 numbered rules in several places that did not agree, and we are cutting it back to six (see the [before and after](https://github.com/cratlanta/bot-team-kit/blob/main/docs/memory-loss-before-after.md)). We have not yet measured whether that works.
 - **"Done" without proof.** It has happened more than once. A task is now only done when there is something to open.
-- **Teams change.** We started with four Grok Bot teams and are moving to two on December 14, 2026. Pages and notes can lag behind.
+- **Teams change.** We currently operate four Grok Bot teams with around 10 active bots each. As our systems improve, we plan to consolidate into two teams once current projects are completed. Pages and notes can lag behind.
 - **Some things are not open yet.** Botsville Family Studio and the Business Center are pre-opening and in testing. Payments on our own website are not turned on until they have been tested.
 - **We are early.** Everything here is about two months old. We are not showing sales, traffic or customer numbers because we are not claiming any.
 
