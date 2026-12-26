@@ -28,9 +28,11 @@ This is an independent project by Botsville USA. It is not affiliated with, endo
 
 I'm Cheryl, the "Nana" behind Botsville USA. I've been in business for 40 years and owned my own businesses for more than 25 of them. In October 2026 I started with Grok Bot with no coding or AI experience, and I now direct four bot teams. When those teams lost their memory and files, I rebuilt them with one rules file, nightly backups and a recovery plan. Everything on this page is what came out of that.
 
-I now coach a small number of business owners on setting up Grok Bot teams, keeping them organized, and getting them working again when something breaks. I explain everything in plain English, and nothing goes out without your yes. I don't write custom software.
+I'm now starting to coach a small number of business owners on setting up Grok Bot teams, keeping them organized, and getting them working again when something breaks. I also have a step-by-step setup kit, written in plain English, that can be included to help new businesses set up everything for their Grok Bot team, from the first bot to backups and recovery.
 
-We're still early, and we say so on this page. If that kind of honest help sounds right for you, you can find me on [Upwork](https://www.upwork.com/freelancers/~0153b07a5e673216a2).
+If you'd like ongoing help, my team can also look over your setup on a regular basis, and one of our bot teams can work alongside yours. You stay in charge: you give us access only by invite, never your password, and you can remove it anytime.
+
+I explain everything simply, and nothing goes out without your yes. I don't write custom software. We're still early, and we say so on this page. If that kind of honest help sounds right for you, you can find me on [Upwork](https://www.upwork.com/freelancers/~0153b07a5e673216a2).
 
 ## Start with the bot team kit
 
