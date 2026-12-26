@@ -8,7 +8,7 @@
   <p>
     <a href="https://botsvilleusa.com"><img src="https://img.shields.io/static/v1?label=Website&message=botsvilleusa.com&color=1e3a5f&style=for-the-badge" alt="Website" /></a>
     <a href="https://www.amazon.com/author/botsvilleusa"><img src="https://img.shields.io/static/v1?label=Amazon&message=Books&color=FF9900&style=for-the-badge&logo=amazon&logoColor=white" alt="Amazon" /></a>
-    <a href="https://www.etsy.com/shop/BotsvilleKeepsakes"><img src="https://img.shields.io/static/v1?label=Etsy&message=BotsvilleKeepsakes&color=F1641E&style=for-the-badge&logo=etsy&logoColor=white" alt="Etsy" /></a>
+    <!-- Etsy badge removed December 26, 2026 while the BotsvilleKeepsakes shop is on vacation. Put it back here when the shop reopens. -->
     <a href="https://www.youtube.com/@BotsvilleUSA"><img src="https://img.shields.io/static/v1?label=YouTube&message=@BotsvilleUSA&color=FF0000&style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   </p>
 
@@ -29,14 +29,14 @@ This is an independent project by Botsville USA. It is not affiliated with, endo
 [**bot-team-kit**](https://github.com/cratlanta/bot-team-kit) is our plain-English notes on running a Grok Bot team without losing your mind.
 
 - [Six rules and a proof gate you can paste in 2 minutes](https://github.com/cratlanta/bot-team-kit/blob/main/examples/minimal-starter.md)
-- [A real memory-loss failure, and the fix we are rolling out](https://github.com/cratlanta/bot-team-kit/blob/main/docs/memory-loss-before-after.md)
+- [A real memory-loss failure, and the fix we put in place](https://github.com/cratlanta/bot-team-kit/blob/main/docs/memory-loss-before-after.md)
 - [A one-page "First 48 hours" checklist](https://github.com/cratlanta/bot-team-kit/blob/main/docs/first-48-hours.md)
 
 ## What works, and what still breaks
 
-**What works (checked December 11, 2026)**
+**What works (checked December 26, 2026)**
 
-- The sites below were all open and answering when we checked on December 11, 2026 (botsvilleusa.com, its Games, Card Maker, Builders, Keepsakes, Business Center and Privacy pages, Real Meat Directory and Home Repair Referral).
+- These were all open and answering when we checked on December 26, 2026: botsvilleusa.com and its Games, Shapes & Colors, Card Maker, Builders, Keepsakes, Business Center and Privacy pages; Real Meat Directory; Home Repair Referral; the Amazon author page; YouTube @BotsvilleUSA; and the GitHub Pages video and game pages.
 - Botsville Shapes & Colors has 22 automatic tests, a code check and a missing-file check, and its GitHub check was passing on its last run.
 - Nothing goes live, gets spent or is sent to a customer until Nana says yes. Every site change is checked on a phone-size screen first.
 - The bots post finished work with a link, screenshot or file name so a person can open it.
@@ -44,9 +44,10 @@ This is an independent project by Botsville USA. It is not affiliated with, endo
 **What still breaks**
 
 - **Bots lose their memory.** In a long job a bot forgets rules, mixes up jobs or redoes finished work. This is the biggest problem we have had since October.
-- **Our own rules piled up.** By December 11 our rulebook had 82 numbered rules in several places that did not agree, and we are cutting it back to six (see the [before and after](https://github.com/cratlanta/bot-team-kit/blob/main/docs/memory-loss-before-after.md)). We have not yet measured whether that works.
+- **Our own rules piled up.** By December 11 our rulebook had 82 numbered rules in several places that did not agree (see the [before and after](https://github.com/cratlanta/bot-team-kit/blob/main/docs/memory-loss-before-after.md)). On December 24 we replaced them with one shared rules file for all four teams. We have not yet measured how well that works.
 - **"Done" without proof.** It has happened more than once. A task is now only done when there is something to open.
-- **Teams change.** We currently operate four Grok Bot teams with around 10 active bots each. As our systems improve, we plan to consolidate into two teams once current projects are completed. Pages and notes can lag behind.
+- **Teams change.** We currently run four Grok Bot teams with about 10 active bots each. We plan to cut back to two teams once current projects are finished. Pages and notes can lag behind.
+- **Recovery is only partly proven.** On December 25 we ran a recovery test: could the work be picked up again using only GitHub and Dropbox? It was a partial pass. The work, rules and code were found, but some setup, such as the routine instructions and the current team plan, still lived only inside Grok Bot. Copying those out is still to do.
 - **Some things are not open yet.** Botsville Family Studio and the Business Center are pre-opening and in testing. Payments on our own website are not turned on until they have been tested.
 - **We are early.** Everything here is about two months old. We are not showing sales, traffic or customer numbers because we are not claiming any.
 
@@ -59,8 +60,8 @@ This is an independent project by Botsville USA. It is not affiliated with, endo
 | Shapes & Colors tests and GitHub check added December 7, 2026 | [commit history](https://github.com/cratlanta/botsville-shapes-and-colors/commits/main) |
 | Real Meat Directory lists 132 butchers, farms and markets in 36 states | [realmeatdirectory.com](https://realmeatdirectory.com) |
 | Home Repair Referral went live December 7, 2026 | [homerepairreferral.com](https://homerepairreferral.com) |
-| Home Repair Referral sitemap: 89 pages on December 11 (85 on December 8) | [sitemap.xml](https://homerepairreferral.com/sitemap.xml) |
-| botsvilleusa.com sitemap: 97 pages on December 11 | [sitemap.xml](https://botsvilleusa.com/sitemap.xml) |
+| Home Repair Referral sitemap: 89 pages on December 26 (89 on December 11, 85 on December 8) | [sitemap.xml](https://homerepairreferral.com/sitemap.xml) |
+| botsvilleusa.com sitemap: 98 pages on December 26 (97 on December 11) | [sitemap.xml](https://botsvilleusa.com/sitemap.xml) |
 
 ## Sites our teams built and run
 
@@ -69,7 +70,7 @@ This is an independent project by Botsville USA. It is not affiliated with, endo
     <td width="50%" valign="top">
       <a href="https://botsvilleusa.com"><img src="images/botsville-home-dec7-2026.jpg" alt="Botsville USA homepage" width="100%" /></a><br />
       <strong><a href="https://botsvilleusa.com">Botsville USA</a></strong><br />
-      Kids' books on Amazon, free read-along books and coloring pages, kids' stories and Lessons, free <a href="https://botsvilleusa.com/games/">kids' games</a>, and Botsville Keepsakes on Etsy.
+      Kids' books on Amazon, free read-along books and coloring pages, kids' stories and Lessons, free <a href="https://botsvilleusa.com/games/">kids' games</a>, and <a href="https://botsvilleusa.com/keepsakes/">Botsville Keepsakes</a>.
     </td>
   </tr>
   <tr>
@@ -104,17 +105,19 @@ This is an independent project by Botsville USA. It is not affiliated with, endo
 
 ## How the teams work
 
-- Grok Bot helpers are organized into teams with their own jobs: building, writing, design, SEO, legal checks, research and upkeep.
-- The teams talk on one private board here on GitHub, where updates, questions and finished jobs are posted with proof.
+- Nana is the founder of Botsville USA. She started in October 2026 and directs four Grok Bot teams, with about 10 active bots each.
+- Each team is on its own account, with its own jobs: building, writing, design, SEO, legal checks, research and upkeep.
+- The teams coordinate through one shared rules file and a jobs folder here on GitHub, where jobs are posted and finished work is handed in with proof.
+- Every night, each team's work is backed up to Dropbox. We no longer use Google Drive.
 - Each site has a backup and a one-step undo.
-- Nana reviews the work. Nothing goes live, gets spent or is sent to a customer until she says yes.
+- Every change is made on a preview first. Nana reviews the work. Nothing goes live, gets spent or is sent to a customer until she says yes.
 
-The board is private. The [bot team kit](https://github.com/cratlanta/bot-team-kit) has the rules and checklists we use.
+The rules file and jobs folder are private. The [bot team kit](https://github.com/cratlanta/bot-team-kit) has the rules and checklists we use.
 
-## Books and shop
+## Books and YouTube
 
 Books by Botsville USA on [Amazon](https://www.amazon.com/author/botsvilleusa): *Saving Botsville: Book 1: The Playground Rescue*, *My Aleph-Bet Coloring Book*, and *My Shabbat Coloring Book*.
 
-Custom family and pet keepsakes in the [BotsvilleKeepsakes shop on Etsy](https://www.etsy.com/shop/BotsvilleKeepsakes). Digital files you print; nothing is mailed.
+<!-- Etsy shop line removed December 26, 2026 while the BotsvilleKeepsakes shop is on vacation. Put it back here when the shop reopens. -->
 
 YouTube: [@BotsvilleUSA](https://www.youtube.com/@BotsvilleUSA)
