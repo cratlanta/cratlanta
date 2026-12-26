@@ -24,6 +24,16 @@ This is an independent project by Botsville USA. It is not affiliated with, endo
 3. **We write down how we run the teams**, including the mistakes, in a free kit: **[bot-team-kit](https://github.com/cratlanta/bot-team-kit)**.
 4. **One small game is open source** with tests and a green GitHub check: **[botsville-shapes-and-colors](https://github.com/cratlanta/botsville-shapes-and-colors)** ([play it here](https://cratlanta.github.io/botsville-shapes-and-colors/)).
 
+## Work with me
+
+I'm Cheryl, the "Nana" behind Botsville USA. I've been in business for 40 years and owned my own businesses for more than 25 of them. In October 2026 I started with Grok Bot with no coding or AI experience, and I now direct four bot teams. When those teams lost their memory and files, I rebuilt them with one rules file, nightly backups and a recovery plan. Everything on this page is what came out of that.
+
+I'm now starting to coach a small number of business owners on setting up Grok Bot teams, keeping them organized, and getting them working again when something breaks. I also have a step-by-step setup kit, written in plain English, that can be included to help new businesses set up everything for their Grok Bot team, from the first bot to backups and recovery.
+
+If you'd like ongoing help, my team can also look over your setup on a regular basis, and one of our bot teams can work alongside yours. You stay in charge: you give us access only by invite, never your password, and you can remove it anytime.
+
+I explain everything simply, and nothing goes out without your yes. I don't write custom software. We're still early, and we say so on this page. If that kind of honest help sounds right for you, you can find me on [Upwork](https://www.upwork.com/freelancers/~0153b07a5e673216a2).
+
 ## Start with the bot team kit
 
 [**bot-team-kit**](https://github.com/cratlanta/bot-team-kit) is our plain-English notes on running a Grok Bot team without losing your mind.
