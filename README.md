@@ -127,7 +127,7 @@ The rules file, the jobs folder and our team notes are private. When Cheryl work
 
 ## Books and YouTube
 
-Books by Botsville USA on [Amazon](https://www.amazon.com/author/botsvilleusa): *Saving Botsville: Book 1: The Playground Rescue*, *My Aleph-Bet Coloring Book*, and *My Shabbat Coloring Book*.
+Books by Botsville USA on [Amazon](https://www.amazon.com/author/botsvilleusa): *Saving Botsville: Book 1: The Playground Rescue*, *Kabotsville Jewish Holidays*, *My Aleph-Bet Coloring Book*, and *My Shabbat Coloring Book*.
 
 <!-- Etsy shop line removed December 26, 2026 while the BotsvilleKeepsakes shop is on vacation. Put it back here when the shop reopens. -->
 
