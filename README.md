@@ -21,7 +21,7 @@ This is an independent project by Botsville USA. It is not affiliated with, endo
 
 1. **Nana started in October 2026** with no coding experience and no AI experience.
 2. **Grok Bot teams she directs built the sites below.** The bots do the work, other bots check it, and Nana approves every change before it goes live.
-3. **We write down how we run the teams**, including the mistakes, in a free kit: **[bot-team-kit](https://github.com/cratlanta/bot-team-kit)**.
+3. **We write down how we run the teams**, including the mistakes. Those team notes are kept private now. When Cheryl works with someone, she can share a personalized setup kit.
 4. **One small game is open source** with tests and a green GitHub check: **[botsville-shapes-and-colors](https://github.com/cratlanta/botsville-shapes-and-colors)** ([play it here](https://cratlanta.github.io/botsville-shapes-and-colors/)).
 
 ## Work with me
@@ -34,13 +34,14 @@ If you'd like ongoing help, my team can also look over your setup on a regular b
 
 I explain everything simply, and nothing goes out without your yes. I don't write custom software. We're still early, and we say so on this page. If that kind of honest help sounds right for you, you can find me on [Upwork](https://www.upwork.com/freelancers/~0153b07a5e673216a2).
 
-## Start with the bot team kit
+**Case studies**
 
-[**bot-team-kit**](https://github.com/cratlanta/bot-team-kit) is our plain-English notes on running a Grok Bot team without losing your mind.
+1. [Recovery and continuity](case-studies/recovery-and-continuity.md) ([PDF](case-studies/Upwork-1-Recovery-Case-Study.pdf))
+2. [Real projects, with me as director](case-studies/real-projects.md) ([PDF](case-studies/Upwork-2-Real-Projects-Case-Study.pdf))
 
-- [Six rules and a proof gate you can paste in 2 minutes](https://github.com/cratlanta/bot-team-kit/blob/main/examples/minimal-starter.md)
-- [A real memory-loss failure, and the fix we put in place](https://github.com/cratlanta/bot-team-kit/blob/main/docs/memory-loss-before-after.md)
-- [A one-page "First 48 hours" checklist](https://github.com/cratlanta/bot-team-kit/blob/main/docs/first-48-hours.md)
+## Our team notes
+
+Our plain-English notes on running a Grok Bot team are kept private now. When Cheryl works with someone, she can share a personalized setup kit, written for that business.
 
 ## What works, and what still breaks
 
@@ -54,7 +55,7 @@ I explain everything simply, and nothing goes out without your yes. I don't writ
 **What still breaks**
 
 - **Bots lose their memory.** In a long job a bot forgets rules, mixes up jobs or redoes finished work. This is the biggest problem we have had since October.
-- **Our own rules piled up.** By December 11 our rulebook had 82 numbered rules in several places that did not agree (see the [before and after](https://github.com/cratlanta/bot-team-kit/blob/main/docs/memory-loss-before-after.md)). On December 24 we replaced them with one shared rules file for all four teams. We have not yet measured how well that works.
+- **Our own rules piled up.** By December 11 our rulebook had 82 numbered rules in several places that did not agree. On December 24 we replaced them with one shared rules file for all four teams. We have not yet measured how well that works.
 - **"Done" without proof.** It has happened more than once. A task is now only done when there is something to open.
 - **Teams change.** We currently run four Grok Bot teams with about 10 active bots each. We plan to cut back to two teams once current projects are finished. Pages and notes can lag behind.
 - **Recovery is only partly proven.** On December 25 we ran a recovery test: could the work be picked up again using only GitHub and Dropbox? It was a partial pass. The work, rules and code were found, but some setup, such as the routine instructions and the current team plan, still lived only inside Grok Bot. Copying those out is still to do.
@@ -65,8 +66,8 @@ I explain everything simply, and nothing goes out without your yes. I don't writ
 
 | Fact | Where to check |
 |---|---|
-| Public repos: 3 (`cratlanta`, `bot-team-kit`, `botsville-shapes-and-colors`) | [github.com/cratlanta](https://github.com/cratlanta?tab=repositories) |
-| Kit first published December 7, 2026 | [commit history](https://github.com/cratlanta/bot-team-kit/commits/main) |
+| Public repos: 2 (`cratlanta`, `botsville-shapes-and-colors`) | [github.com/cratlanta](https://github.com/cratlanta?tab=repositories) |
+| Team notes first published December 7, 2026, and kept private since December 26, 2026 | Not public |
 | Shapes & Colors tests and GitHub check added December 7, 2026 | [commit history](https://github.com/cratlanta/botsville-shapes-and-colors/commits/main) |
 | Real Meat Directory lists 132 butchers, farms and markets in 36 states | [realmeatdirectory.com](https://realmeatdirectory.com) |
 | Home Repair Referral went live December 7, 2026 | [homerepairreferral.com](https://homerepairreferral.com) |
@@ -122,7 +123,7 @@ I explain everything simply, and nothing goes out without your yes. I don't writ
 - Each site has a backup and a one-step undo.
 - Every change is made on a preview first. Nana reviews the work. Nothing goes live, gets spent or is sent to a customer until she says yes.
 
-The rules file and jobs folder are private. The [bot team kit](https://github.com/cratlanta/bot-team-kit) has the rules and checklists we use.
+The rules file, the jobs folder and our team notes are private. When Cheryl works with someone, she can share a personalized setup kit.
 
 ## Books and YouTube
 
