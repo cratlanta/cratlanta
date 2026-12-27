@@ -34,6 +34,11 @@ If you'd like ongoing help, my team can also look over your setup on a regular b
 
 I explain everything simply, and nothing goes out without your yes. I don't write custom software. We're still early, and we say so on this page. If that kind of honest help sounds right for you, you can find me on [Upwork](https://www.upwork.com/freelancers/~0153b07a5e673216a2).
 
+**Case studies**
+
+1. [Recovery and continuity](case-studies/recovery-and-continuity.md) ([PDF](case-studies/Upwork-1-Recovery-Case-Study.pdf))
+2. [Real projects, with me as director](case-studies/real-projects.md) ([PDF](case-studies/Upwork-2-Real-Projects-Case-Study.pdf))
+
 ## Start with the bot team kit
 
 [**bot-team-kit**](https://github.com/cratlanta/bot-team-kit) is our plain-English notes on running a Grok Bot team without losing your mind.
