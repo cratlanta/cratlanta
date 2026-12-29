@@ -4,9 +4,9 @@
 
 **Test date.** Tuesday, December 29, 2026. The test started at 12:58 AM ET, and the recovery was done by 1:18 AM ET, about 20 minutes later.
 
-**Conditions.** A brand-new bot, with no memory and no chat history, took over using only the saved GitHub records and the Dropbox backups. Nothing was wiped, and the live teams and sites were not touched. It was a simulation. Four teams were each graded on their top 4 bots.
+**Conditions.** A brand-new bot, with no memory and no chat history, took over using only the saved GitHub records and the Dropbox backups. Nothing was wiped, and the live teams and sites were not touched. It was a simulation. The final test graded 16 bots, the top 4 on each of the four teams, instead of all 40.
 
-**What first went wrong, and how it was corrected.** The first grade that night was FAIL, for two reasons. The test bot copied a saved file instead of remaking it, and the test was graded on each team's full roster instead of its top 4 bots. Both were corrected: the test bot remade the finished work from saved notes, and the test was regraded on each team's top 4 bots. After the fixes, the final grade was PASS.
+**What first went wrong, and how it was corrected.** The first grade that night was FAIL, for two reasons. The test bot copied a saved file instead of remaking it, and the test was graded on each team's full roster instead of its top 4 bots (40 bots instead of 16). Both were corrected: the test bot remade the finished work from saved notes, and the test was regraded on each team's top 4 bots. After the fixes, the final grade was PASS.
 
 **Recovery time.** About 20 minutes, from 12:58 AM ET to 1:18 AM ET.
 
