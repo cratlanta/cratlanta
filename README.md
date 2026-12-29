@@ -3,7 +3,9 @@
 
   <h1>Botsville USA</h1>
 
-  <p><strong>Grok Bot team training for non-coders | Setup, handoffs and recovery | Beginner course + personalized kit in development | Botsville USA</strong></p>
+  <p><strong>Build, Manage &amp; Recover Your Own Grok Bot Team — No Coding Required.</strong></p>
+
+  <p>We are developing a step-by-step training course and personalized starter kit for everyday business owners. Based on real experience building and recovering multiple AI teams, our program is designed to teach you how to operate your own team independently, recognize problems, prevent lost work and recover from setbacks.</p>
 
   <p>
     <a href="https://botsvilleusa.com"><img src="https://img.shields.io/static/v1?label=Website&message=botsvilleusa.com&color=1e3a5f&style=for-the-badge" alt="Website" /></a>
@@ -21,14 +23,18 @@ This is an independent project by Botsville USA. It is not affiliated with, endo
 
 1. **Nana started in October 2026** with no coding experience and no AI experience.
 2. **Grok Bot teams she directs built the sites below.** The bots do the work, other bots check it, and Nana approves every change before it goes live.
-3. **We write down how we run the teams**, including the mistakes. Those team notes are kept private now. When I work with someone, I can share a personalized setup kit.
+3. **We write down how we run the teams**, including the mistakes. Those team notes are kept private now. I am preparing a personalized starter kit to go with the course.
 4. **One small game is open source** with tests and a green GitHub check: **[botsville-shapes-and-colors](https://github.com/cratlanta/botsville-shapes-and-colors)** ([play it here](https://cratlanta.github.io/botsville-shapes-and-colors/)).
 
-## Work with me
+## Learn to run your own team
 
 I am a business owner with 40 years of professional experience. I began working with Grok Bot in October 2026 and learned first-hand how to build, organize and recover AI teams. Botsville is an independent project, not affiliated with or endorsed by Grok or xAI.
 
-Our primary training offer is a beginner-friendly Grok Bot course and a personalized implementation kit, designed to help nontechnical business owners run their own teams. Personal coaching, troubleshooting and continuing support are optional extras. The program is undergoing beginner testing and review before launch.
+The course and personalized starter kit will teach you to build, manage and recover your own Grok Bot team independently. The program is undergoing beginner testing and review before launch.
+
+<!-- Extra help -->
+Optional one-on-one guidance is available for specific business needs after completing the relevant course material.
+<!-- End extra help -->
 
 Our public case studies show real projects, tested results and lessons learned. Our full operating system and training materials remain private.
 
@@ -39,7 +45,7 @@ Our public case studies show real projects, tested results and lessons learned. 
 
 ## Our team notes
 
-Our plain-English notes on running a Grok Bot team are kept private now. When I work with someone, I can share a personalized setup kit, written for that business.
+Our plain-English notes on running a Grok Bot team are kept private now. I am preparing a personalized starter kit, written for each business, to help learners work independently.
 
 ## What works, and what still breaks
 
@@ -122,7 +128,7 @@ Our plain-English notes on running a Grok Bot team are kept private now. When I 
 - Each site has a backup and a one-step undo.
 - Every change is made on a preview first. Nana reviews the work. Nothing goes live, gets spent or is sent to a customer until she says yes.
 
-The rules file, the jobs folder and our team notes are private. When I work with someone, I can share a personalized setup kit.
+The rules file, the jobs folder and our team notes are private. The planned course and personalized starter kit will give learners the starting materials they need to run their own teams.
 
 ## Books and YouTube
 
