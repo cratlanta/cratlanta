@@ -10,7 +10,7 @@
 
 **Recovery time.** About 20 minutes, from 12:58 AM ET to 1:18 AM ET. (The finish time was corrected to 1:18 AM ET.)
 
-**Independent checker's findings.** An independent checker bot, BTC · Checker, gave the final grade: PASS. All four teams can be rebuilt, and no more than 24 hours of work would be lost. Each team's newest save was within 24 hours. The remake passed: the finished work was rebuilt from saved notes, not copied. The full evidence is kept private.
+**Independent checker's findings.** An independent checker bot, BTC · Checker, gave the final grade: PASS. All four teams can be rebuilt. Every team's backup was less than 24 hours old. Each team's newest save was within 24 hours. The remake passed: the finished work was rebuilt from saved notes, not copied. The full evidence is kept private.
 
 Separately from the grade, a log review found no mismatches in the records that could be read.
 
@@ -30,4 +30,6 @@ I approve changes myself, with one limited standing exception for job files. I a
 
 [Read the full case study (PDF)](Upwork-1-Recovery-Case-Study.pdf)
 
-*Note, December 29, 2026: the PDF above is the earlier version, saved before the December 29 simulation. It is kept as a record and does not yet include the December 29 result.*
+*Updated December 29, 2026: the PDF above now matches this case study and includes the December 29 simulation. The earlier PDF was retired on December 29, 2026.*
+
+<!-- Retired December 29, 2026. Previous note: *Note, December 29, 2026: the PDF above is the earlier version, saved before the December 29 simulation. It is kept as a record and does not yet include the December 29 result.* The earlier PDF is preserved as Upwork-1-Recovery-Case-Study-retired-2026-12-29.pdf. Previous wording in the independent checker's findings: "All four teams can be rebuilt, and no more than 24 hours of work would be lost." -->
