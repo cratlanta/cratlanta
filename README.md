@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="images/nana-and-the-bots-banner-v2.png" width="100%" alt="Botsville USA. Nana &amp; the Bots. Started by Nana. Built by Bot Teams. Endless Possibilities." />
+  <img src="images/nana-and-the-bots-banner-v2.png" width="100%" alt="Botsville USA. Nana & the Bots. Started by Nana. Built by Bot Teams. Endless Possibilities." />
 
   <h1>Botsville USA</h1>
 
-  <p><strong>A beginner started in October 2026. Grok Bot teams built the sites. This is how we run them, and where it still breaks.</strong></p>
+  <p><strong>Grok Bot team training for non-coders | Setup, handoffs and recovery | Beginner course + personalized kit in development | Botsville USA</strong></p>
 
   <p>
     <a href="https://botsvilleusa.com"><img src="https://img.shields.io/static/v1?label=Website&message=botsvilleusa.com&color=1e3a5f&style=for-the-badge" alt="Website" /></a>
@@ -21,18 +21,16 @@ This is an independent project by Botsville USA. It is not affiliated with, endo
 
 1. **Nana started in October 2026** with no coding experience and no AI experience.
 2. **Grok Bot teams she directs built the sites below.** The bots do the work, other bots check it, and Nana approves every change before it goes live.
-3. **We write down how we run the teams**, including the mistakes. Those team notes are kept private now. When Cheryl works with someone, she can share a personalized setup kit.
+3. **We write down how we run the teams**, including the mistakes. Those team notes are kept private now. When I work with someone, I can share a personalized setup kit.
 4. **One small game is open source** with tests and a green GitHub check: **[botsville-shapes-and-colors](https://github.com/cratlanta/botsville-shapes-and-colors)** ([play it here](https://cratlanta.github.io/botsville-shapes-and-colors/)).
 
 ## Work with me
 
-I'm Cheryl, the "Nana" behind Botsville USA. I've been in business for 40 years and owned my own businesses for more than 25 of them. In October 2026 I started with Grok Bot with no coding or AI experience, and I now direct four bot teams. When those teams lost their memory and files, I rebuilt them with one rules file, nightly backups and a recovery plan. Everything on this page is what came out of that.
+I am a business owner with 40 years of professional experience. I began working with Grok Bot in October 2026 and learned first-hand how to build, organize and recover AI teams. Botsville is an independent project, not affiliated with or endorsed by Grok or xAI.
 
-I'm now starting to coach a small number of business owners on setting up Grok Bot teams, keeping them organized, and getting them working again when something breaks. I also have a personalized step-by-step setup kit, written in plain English and filled in for your business, with only the parts you need, to help you set up everything for your Grok Bot team, from the first bot to backups and recovery.
+Our primary training offer is a beginner-friendly Grok Bot course and a personalized implementation kit, designed to help nontechnical business owners run their own teams. Personal coaching, troubleshooting and continuing support are optional extras. The program is undergoing beginner testing and review before launch.
 
-If you'd like ongoing help, my team can also look over your setup on a regular basis, and one of our bot teams can work alongside yours. You stay in charge: you give us access only by invite, never your password, and you can remove it anytime.
-
-I explain everything simply, and nothing goes out without your yes. I don't write custom software. We're still early, and we say so on this page. If that kind of honest help sounds right for you, you can find me on [Upwork](https://www.upwork.com/freelancers/~0153b07a5e673216a2).
+Our public case studies show real projects, tested results and lessons learned. Our full operating system and training materials remain private.
 
 **Case studies**
 
@@ -41,7 +39,7 @@ I explain everything simply, and nothing goes out without your yes. I don't writ
 
 ## Our team notes
 
-Our plain-English notes on running a Grok Bot team are kept private now. When Cheryl works with someone, she can share a personalized setup kit, written for that business.
+Our plain-English notes on running a Grok Bot team are kept private now. When I work with someone, I can share a personalized setup kit, written for that business.
 
 ## What works, and what still breaks
 
@@ -93,7 +91,7 @@ Our plain-English notes on running a Grok Bot team are kept private now. When Ch
     </td>
     <td width="50%" valign="top">
       <a href="https://botsvilleusa.com/builders/"><img src="images/builders.jpg" alt="Builders and Inventors homepage" width="100%" /></a><br />
-      <strong><a href="https://botsvilleusa.com/builders/">Builders &amp; Inventors</a></strong><br />
+      <strong><a href="https://botsvilleusa.com/builders/">Builders & Inventors</a></strong><br />
       A Botsville neighborhood for ages 7 to 11, where the builder bots invent new things.
     </td>
   </tr>
@@ -124,7 +122,7 @@ Our plain-English notes on running a Grok Bot team are kept private now. When Ch
 - Each site has a backup and a one-step undo.
 - Every change is made on a preview first. Nana reviews the work. Nothing goes live, gets spent or is sent to a customer until she says yes.
 
-The rules file, the jobs folder and our team notes are private. When Cheryl works with someone, she can share a personalized setup kit.
+The rules file, the jobs folder and our team notes are private. When I work with someone, I can share a personalized setup kit.
 
 ## Books and YouTube
 
