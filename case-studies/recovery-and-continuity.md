@@ -6,7 +6,7 @@
 
 **Conditions.** A brand-new bot, with no memory and no chat history, took over using only the saved GitHub records and the Dropbox backups. Nothing was wiped. It was a simulation. The final test graded 16 bots, the top 4 on each of the four teams, instead of about 40.
 
-**What first went wrong, and how it was corrected.** The first grade that night was FAIL, for two reasons. The test bot copied a saved file instead of remaking it, and one check (that nothing went live, was sent or was paid) had not been independently verified. The test bot then remade the finished work from saved notes, and the test was graded again. The unverified check was later taken out of the grade and reviewed separately. Separately, I then narrowed the grading, first to each team's top 4 bots and then to the rebuild only. After the fixes, the final grade was PASS.
+**What first went wrong, and how it was corrected.** The first grade that night was FAIL, for two reasons. The test bot copied a saved file instead of remaking it, and one check (that nothing went live, was sent or was paid) had not been independently verified. The test bot then remade the finished work from saved notes, and the test was graded again. The unverified check was later taken out of the grade and reviewed separately. Separately, the first grade was the team's mistake: it graded each team's full roster and more than the rebuild, even though I had said several times before the test to grade only each team's top 4 bots and only the rebuild. The test was then graded the way I had asked. After the fixes, the final grade was PASS.
 
 **Recovery time.** About 20 minutes, from 12:58 AM ET to 1:18 AM ET. (The finish time was corrected to 1:18 AM ET.)
 
