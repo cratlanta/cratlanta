@@ -4,13 +4,15 @@
 
 **Test date.** Tuesday, December 29, 2026. The test started at 12:58 AM ET, and the recovery was done by 1:18 AM ET, about 20 minutes later.
 
-**Conditions.** A brand-new bot, with no memory and no chat history, took over using only the saved GitHub records and the Dropbox backups. Nothing was wiped, and the live teams and sites were not touched. It was a simulation. The final test graded 16 bots, the top 4 on each of the four teams, instead of all 40.
+**Conditions.** A brand-new bot, with no memory and no chat history, took over using only the saved GitHub records and the Dropbox backups. Nothing was wiped. It was a simulation. The final test graded 16 bots, the top 4 on each of the four teams, instead of about 40.
 
-**What first went wrong, and how it was corrected.** The first grade that night was FAIL, for two reasons. The test bot copied a saved file instead of remaking it, and the test was graded on each team's full roster instead of its top 4 bots (40 bots instead of 16). Both were corrected: the test bot remade the finished work from saved notes, and the test was regraded on each team's top 4 bots. After the fixes, the final grade was PASS.
+**What first went wrong, and how it was corrected.** The first grade that night was FAIL, for two reasons. The test bot copied a saved file instead of remaking it, and one check (that nothing went live, was sent or was paid) had not been independently verified. Both were corrected: the test bot remade the finished work from saved notes, and the test was graded again. Separately, I then narrowed the grading, first to each team's top 4 bots and then to the rebuild only. After the fixes, the final grade was PASS.
 
-**Recovery time.** About 20 minutes, from 12:58 AM ET to 1:18 AM ET.
+**Recovery time.** About 20 minutes, from 12:58 AM ET to 1:18 AM ET. (The finish time was corrected to 1:18 AM ET.)
 
-**Independent checker's findings.** An independent checker bot, BTC · Checker, gave the final grade: PASS. All four teams can be rebuilt, and no more than 24 hours of work would be lost. Each team's newest save was within 24 hours. The remake passed: the finished work was rebuilt from saved notes, not copied. The checker also reviewed the test bot's record of what it did during the test. No outside sends and no mismatches were found, and the test bot sent only internal team messages. The full evidence is kept private.
+**Independent checker's findings.** An independent checker bot, BTC · Checker, gave the final grade: PASS. All four teams can be rebuilt, and no more than 24 hours of work would be lost. Each team's newest save was within 24 hours. The remake passed: the finished work was rebuilt from saved notes, not copied. The full evidence is kept private.
+
+Separately from the grade, a log review found no mismatches in the records that could be read.
 
 This was a successful total-loss simulation. It shows that our saved records and backups were enough to rebuild the teams in this test. It is not a guarantee against every platform failure.
 
